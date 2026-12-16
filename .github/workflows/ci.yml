@@ -1,0 +1,60 @@
+name: Verify BealOrder3 (Lean 4.35.0 + Dual Zero-Float Python)
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify SHA-256 checksums
+        run: sha256sum -c CHECKSUMS.sha256
+
+      - name: Run primary exact-rational verifier (+ 6 negative controls)
+        run: python3 verify.py --controls
+
+      - name: Run blind independent verifier (+ 6 negative controls, zero math import)
+        run: python3 verify_independent.py --controls
+
+      - name: Install elan & Lean 4.35.0
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain leanprover/lean4:v4.35.0
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+
+      - name: Build standalone zero-Mathlib Lean 4.35.0 proof suite
+        working-directory: lean
+        run: lake build
+
+      - name: Run strict axiom audit (-DwarningAsError=true)
+        working-directory: lean
+        run: lake env lean -DwarningAsError=true VerifyAxioms.lean
+
+      - name: Enforce zero forbidden tokens in Lean proofs (excluding PalomarChallenge)
+        run: |
+          python3 - <<'EOF'
+          import pathlib, re, sys
+          bad = []
+          for p in sorted(pathlib.Path('lean').rglob('*.lean')):
+              if p.name in ('PalomarChallenge.lean',):
+                  continue
+              txt = p.read_text(encoding='utf-8')
+              for tok in (r'\bsorry\b', r'\badmit\b', r'\bnative_decide\b', r'\baxiom\b'):
+                  for i, ln in enumerate(txt.splitlines(), 1):
+                      code = ln.split('--', 1)[0]
+                      if re.search(tok, code):
+                          bad.append(f'{p}:{i}: {tok}: {ln.strip()}')
+          if bad:
+              print('FORBIDDEN TOKENS FOUND:', *bad, sep='\n')
+              sys.exit(1)
+          print('ZERO FORBIDDEN TOKENS ACROSS ALL PROOF FILES.')
+          EOF

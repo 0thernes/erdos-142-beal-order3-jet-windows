@@ -1,0 +1,31 @@
+name = "beal_order3_jet_windows"
+version = "1.0.0"
+defaultTargets = ["BealOrder3", "Solution", "PalomarSolution", "NonVacuity", "AdversarialTests", "VerifyAxioms"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "BealOrder3"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "PalomarChallenge"
+
+[[lean_lib]]
+name = "PalomarSolution"
+
+[[lean_lib]]
+name = "NonVacuity"
+
+[[lean_lib]]
+name = "AdversarialTests"
+
+[[lean_lib]]
+name = "VerifyAxioms"

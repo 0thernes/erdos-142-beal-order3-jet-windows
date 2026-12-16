@@ -1,0 +1,579 @@
+{
+  "schema_version": "1.0",
+  "title": "Beal Order-3 Primes, Logarithmic Frequency Windows, Order-2 Witt Jet Caps, and All-Degree Vandermonde Matroid Duality for Erdos Problem #142",
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "log_circle_windows": [
+    {
+      "beta": 2,
+      "R": 8,
+      "ratio": [
+        4,
+        1
+      ],
+      "sub": [
+        3,
+        4
+      ],
+      "W_lb_1e8": [
+        63629436,
+        100000000
+      ],
+      "W_ub_1e8": [
+        63629437,
+        100000000
+      ],
+      "H_discrete": [
+        233911,
+        352800
+      ]
+    },
+    {
+      "beta": 1,
+      "R": 4,
+      "ratio": [
+        4,
+        1
+      ],
+      "sub": [
+        3,
+        4
+      ],
+      "W_lb_1e8": [
+        63629436,
+        100000000
+      ],
+      "W_ub_1e8": [
+        63629437,
+        100000000
+      ],
+      "H_discrete": [
+        95,
+        144
+      ]
+    },
+    {
+      "beta": 2,
+      "R": 16,
+      "ratio": [
+        8,
+        1
+      ],
+      "sub": [
+        7,
+        8
+      ],
+      "W_lb_1e8": [
+        120444154,
+        100000000
+      ],
+      "W_ub_1e8": [
+        120444155,
+        100000000
+      ],
+      "H_discrete": [
+        314788345691,
+        259718659200
+      ]
+    },
+    {
+      "beta": 3,
+      "R": 12,
+      "ratio": [
+        4,
+        1
+      ],
+      "sub": [
+        3,
+        4
+      ],
+      "W_lb_1e8": [
+        63629436,
+        100000000
+      ],
+      "W_ub_1e8": [
+        63629437,
+        100000000
+      ],
+      "H_discrete": [
+        33721459,
+        51226560
+      ]
+    },
+    {
+      "beta": 2,
+      "R": 32,
+      "ratio": [
+        16,
+        1
+      ],
+      "sub": [
+        15,
+        16
+      ],
+      "W_lb_1e8": [
+        183508872,
+        100000000
+      ],
+      "W_ub_1e8": [
+        183508873,
+        100000000
+      ],
+      "H_discrete": [
+        19081608444939321572262961139,
+        10426193044147366466460480000
+      ]
+    },
+    {
+      "beta": 1,
+      "R": 2,
+      "ratio": [
+        2,
+        1
+      ],
+      "sub": [
+        1,
+        2
+      ],
+      "W_lb_1e8": [
+        19314718,
+        100000000
+      ],
+      "W_ub_1e8": [
+        19314719,
+        100000000
+      ],
+      "H_discrete": [
+        1,
+        4
+      ]
+    }
+  ],
+  "witt_w2_caps": {
+    "3": {
+      "p": 3,
+      "r3_Fp": 2,
+      "witness_Fp": [
+        0,
+        1
+      ],
+      "r3_W2": 4,
+      "witness_W2": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "lower_bound_sq": 4,
+      "upper_bound_fibre": 6,
+      "strict_supermult": false
+    },
+    "5": {
+      "p": 5,
+      "r3_Fp": 2,
+      "witness_Fp": [
+        0,
+        1
+      ],
+      "r3_W2": 7,
+      "witness_W2": [
+        0,
+        1,
+        3,
+        4,
+        9,
+        10,
+        12
+      ],
+      "lower_bound_sq": 4,
+      "upper_bound_fibre": 10,
+      "strict_supermult": true
+    },
+    "7": {
+      "p": 7,
+      "r3_Fp": 3,
+      "witness_Fp": [
+        0,
+        1,
+        3
+      ],
+      "r3_W2": 10,
+      "witness_W2": [
+        0,
+        1,
+        3,
+        4,
+        9,
+        11,
+        34,
+        35,
+        39,
+        41
+      ],
+      "lower_bound_sq": 9,
+      "upper_bound_fibre": 21,
+      "strict_supermult": true
+    }
+  },
+  "r3_F19_exact": {
+    "r3": 6,
+    "witness": [
+      0,
+      1,
+      3,
+      12,
+      14,
+      15
+    ],
+    "H3_19_size": 6
+  },
+  "order3_primes_table": [
+    {
+      "p": 7,
+      "L": 1,
+      "M": 1,
+      "eisenstein_a": 2,
+      "eisenstein_b": 3,
+      "two_in_H3": false,
+      "H3_size": 2,
+      "ordered_3aps": 0,
+      "N3_per_y": 0,
+      "sgn_M": 1,
+      "is_3ap_free": true
+    },
+    {
+      "p": 13,
+      "L": -5,
+      "M": 1,
+      "eisenstein_a": -1,
+      "eisenstein_b": 3,
+      "two_in_H3": false,
+      "H3_size": 4,
+      "ordered_3aps": 0,
+      "N3_per_y": 0,
+      "sgn_M": -1,
+      "is_3ap_free": true
+    },
+    {
+      "p": 19,
+      "L": 7,
+      "M": 1,
+      "eisenstein_a": 5,
+      "eisenstein_b": 3,
+      "two_in_H3": false,
+      "H3_size": 6,
+      "ordered_3aps": 0,
+      "N3_per_y": 0,
+      "sgn_M": -1,
+      "is_3ap_free": true
+    },
+    {
+      "p": 31,
+      "L": 4,
+      "M": 2,
+      "eisenstein_a": 5,
+      "eisenstein_b": 6,
+      "two_in_H3": true,
+      "H3_size": 10,
+      "ordered_3aps": 20,
+      "N3_per_y": 2,
+      "sgn_M": 0,
+      "is_3ap_free": false
+    },
+    {
+      "p": 37,
+      "L": -11,
+      "M": 1,
+      "eisenstein_a": -4,
+      "eisenstein_b": 3,
+      "two_in_H3": false,
+      "H3_size": 12,
+      "ordered_3aps": 48,
+      "N3_per_y": 4,
+      "sgn_M": 1,
+      "is_3ap_free": false
+    },
+    {
+      "p": 43,
+      "L": -8,
+      "M": 2,
+      "eisenstein_a": -1,
+      "eisenstein_b": 6,
+      "two_in_H3": true,
+      "H3_size": 14,
+      "ordered_3aps": 28,
+      "N3_per_y": 2,
+      "sgn_M": 0,
+      "is_3ap_free": false
+    },
+    {
+      "p": 61,
+      "L": 1,
+      "M": 3,
+      "eisenstein_a": 5,
+      "eisenstein_b": 9,
+      "two_in_H3": false,
+      "H3_size": 20,
+      "ordered_3aps": 80,
+      "N3_per_y": 4,
+      "sgn_M": -1,
+      "is_3ap_free": false
+    },
+    {
+      "p": 67,
+      "L": -5,
+      "M": 3,
+      "eisenstein_a": 2,
+      "eisenstein_b": 9,
+      "two_in_H3": false,
+      "H3_size": 22,
+      "ordered_3aps": 176,
+      "N3_per_y": 8,
+      "sgn_M": 1,
+      "is_3ap_free": false
+    },
+    {
+      "p": 73,
+      "L": 7,
+      "M": 3,
+      "eisenstein_a": 8,
+      "eisenstein_b": 9,
+      "two_in_H3": false,
+      "H3_size": 24,
+      "ordered_3aps": 192,
+      "N3_per_y": 8,
+      "sgn_M": 1,
+      "is_3ap_free": false
+    },
+    {
+      "p": 79,
+      "L": -17,
+      "M": 1,
+      "eisenstein_a": -7,
+      "eisenstein_b": 3,
+      "two_in_H3": false,
+      "H3_size": 26,
+      "ordered_3aps": 208,
+      "N3_per_y": 8,
+      "sgn_M": -1,
+      "is_3ap_free": false
+    },
+    {
+      "p": 97,
+      "L": 19,
+      "M": 1,
+      "eisenstein_a": 11,
+      "eisenstein_b": 3,
+      "two_in_H3": false,
+      "H3_size": 32,
+      "ordered_3aps": 256,
+      "N3_per_y": 8,
+      "sgn_M": -1,
+      "is_3ap_free": false
+    },
+    {
+      "p": 103,
+      "L": 13,
+      "M": 3,
+      "eisenstein_a": 11,
+      "eisenstein_b": 9,
+      "two_in_H3": false,
+      "H3_size": 34,
+      "ordered_3aps": 272,
+      "N3_per_y": 8,
+      "sgn_M": -1,
+      "is_3ap_free": false
+    },
+    {
+      "p": 109,
+      "L": -2,
+      "M": 4,
+      "eisenstein_a": 5,
+      "eisenstein_b": 12,
+      "two_in_H3": true,
+      "H3_size": 36,
+      "ordered_3aps": 360,
+      "N3_per_y": 10,
+      "sgn_M": 0,
+      "is_3ap_free": false
+    },
+    {
+      "p": 127,
+      "L": -20,
+      "M": 2,
+      "eisenstein_a": -7,
+      "eisenstein_b": 6,
+      "two_in_H3": true,
+      "H3_size": 42,
+      "ordered_3aps": 420,
+      "N3_per_y": 10,
+      "sgn_M": 0,
+      "is_3ap_free": false
+    },
+    {
+      "p": 139,
+      "L": -23,
+      "M": 1,
+      "eisenstein_a": -10,
+      "eisenstein_b": 3,
+      "two_in_H3": false,
+      "H3_size": 46,
+      "ordered_3aps": 736,
+      "N3_per_y": 16,
+      "sgn_M": 1,
+      "is_3ap_free": false
+    },
+    {
+      "p": 151,
+      "L": 19,
+      "M": 3,
+      "eisenstein_a": 14,
+      "eisenstein_b": 9,
+      "two_in_H3": false,
+      "H3_size": 50,
+      "ordered_3aps": 800,
+      "N3_per_y": 16,
+      "sgn_M": 1,
+      "is_3ap_free": false
+    },
+    {
+      "p": 157,
+      "L": -14,
+      "M": 4,
+      "eisenstein_a": -1,
+      "eisenstein_b": 12,
+      "two_in_H3": true,
+      "H3_size": 52,
+      "ordered_3aps": 728,
+      "N3_per_y": 14,
+      "sgn_M": 0,
+      "is_3ap_free": false
+    },
+    {
+      "p": 163,
+      "L": 25,
+      "M": 1,
+      "eisenstein_a": 14,
+      "eisenstein_b": 3,
+      "two_in_H3": false,
+      "H3_size": 54,
+      "ordered_3aps": 864,
+      "N3_per_y": 16,
+      "sgn_M": 1,
+      "is_3ap_free": false
+    },
+    {
+      "p": 181,
+      "L": 7,
+      "M": 5,
+      "eisenstein_a": 11,
+      "eisenstein_b": 15,
+      "two_in_H3": false,
+      "H3_size": 60,
+      "ordered_3aps": 960,
+      "N3_per_y": 16,
+      "sgn_M": -1,
+      "is_3ap_free": false
+    },
+    {
+      "p": 193,
+      "L": -23,
+      "M": 3,
+      "eisenstein_a": -7,
+      "eisenstein_b": 9,
+      "two_in_H3": false,
+      "H3_size": 64,
+      "ordered_3aps": 1280,
+      "N3_per_y": 20,
+      "sgn_M": -1,
+      "is_3ap_free": false
+    },
+    {
+      "p": 199,
+      "L": -11,
+      "M": 5,
+      "eisenstein_a": 2,
+      "eisenstein_b": 15,
+      "two_in_H3": false,
+      "H3_size": 66,
+      "ordered_3aps": 1584,
+      "N3_per_y": 24,
+      "sgn_M": 1,
+      "is_3ap_free": false
+    }
+  ],
+  "vandermonde_matroid_cuts": [
+    {
+      "p": 5,
+      "k": 5,
+      "D": 1,
+      "dual_D": 2,
+      "cuts_verified": 32,
+      "max_cut_exp": 2
+    },
+    {
+      "p": 5,
+      "k": 5,
+      "D": 2,
+      "dual_D": 1,
+      "cuts_verified": 32,
+      "max_cut_exp": 2
+    },
+    {
+      "p": 7,
+      "k": 6,
+      "D": 1,
+      "dual_D": 3,
+      "cuts_verified": 64,
+      "max_cut_exp": 2
+    },
+    {
+      "p": 7,
+      "k": 6,
+      "D": 2,
+      "dual_D": 2,
+      "cuts_verified": 64,
+      "max_cut_exp": 3
+    },
+    {
+      "p": 7,
+      "k": 6,
+      "D": 3,
+      "dual_D": 1,
+      "cuts_verified": 64,
+      "max_cut_exp": 2
+    },
+    {
+      "p": 7,
+      "k": 7,
+      "D": 2,
+      "dual_D": 3,
+      "cuts_verified": 128,
+      "max_cut_exp": 3
+    },
+    {
+      "p": 7,
+      "k": 7,
+      "D": 3,
+      "dual_D": 2,
+      "cuts_verified": 128,
+      "max_cut_exp": 3
+    },
+    {
+      "p": 11,
+      "k": 8,
+      "D": 2,
+      "dual_D": 4,
+      "cuts_verified": 256,
+      "max_cut_exp": 3
+    },
+    {
+      "p": 11,
+      "k": 8,
+      "D": 4,
+      "dual_D": 2,
+      "cuts_verified": 256,
+      "max_cut_exp": 3
+    }
+  ]
+}

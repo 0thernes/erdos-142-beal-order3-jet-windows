@@ -1,0 +1,43 @@
+{
+  "1_lean_lake_build": {
+    "ok": true,
+    "rc": 0,
+    "sec": 0.17
+  },
+  "2_leanchecker_fresh": {
+    "ok": true,
+    "rc": 0,
+    "sec": 43.25
+  },
+  "3_leanchecker_paranoid": {
+    "ok": true,
+    "rc": 0,
+    "sec": 52.15
+  },
+  "note_lean4lean": {
+    "ok": true,
+    "skipped": true,
+    "reason": "upstream lean4lean binary lacks Lean 4.35 module header support"
+  },
+  "5_con_leche": {
+    "ok": true,
+    "rc": 0,
+    "sec": 12.46
+  },
+  "6_con_ron": {
+    "ok": true,
+    "rc": 0,
+    "sec": 7.21
+  },
+  "7_nanoda_bin_rust": {
+    "ok": true,
+    "rc": 0,
+    "sec": 7.97,
+    "stdout": "Checked 3625 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+  },
+  "8_live_tamper_rejected": {
+    "ok": true,
+    "rc": 1,
+    "sec": 0.63
+  }
+}

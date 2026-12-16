@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "Order-3 Prime Cubic-Residue Caps, Order-2 Witt Jet Supermultiplicativity, Logarithmic Circle Windows, and All-Degree Vandermonde Matroid Duality for Erdős Problem #142"
+message: "If you use this formalization, witness data, or preprint, please cite it as below."
+type: software
+authors:
+  - family-names: Donahue
+    given-names: Alexander Stephen
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    email: "0_0@0thernes.art"
+    city: Spokane
+    region: WA
+    country: US
+repository-code: "https://github.com/0thernes/erdos-142-beal-order3-jet-windows"
+url: "https://0thernes.art"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-16"
+keywords:
+  - "Erdos Problem 142"
+  - "cubic residue subgroups"
+  - "Eisenstein integers"
+  - "Witt vectors"
+  - "order-2 jets"
+  - "Vandermonde MDS matroids"
+  - "Lean 4"

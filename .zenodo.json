@@ -1,0 +1,24 @@
+{
+  "title": "Order-3 Prime Cubic-Residue Caps, Order-2 Witt Jet Supermultiplicativity, Logarithmic Circle Windows, and All-Degree Vandermonde Matroid Duality for Erdos Problem #142",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Standalone zero-Mathlib Lean 4.35.0 formalization (six-kernel audited), dual zero-float exact-rational Python verifiers, and 9-page AMS-LaTeX preprint isolating four certified algebraic-combinatorial bridges from OpenAI's December 2026 Arithmetic Tensor Geometry and Beal Order-3 Prime preprints to Erdos Problem #142. Not peer reviewed; Erdos Problem #142 remains open.",
+  "creators": [
+    {
+      "name": "Donahue, Alexander Stephen",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Erdos Problem 142",
+    "Eisenstein integers",
+    "cubic residues",
+    "Witt vectors",
+    "Vandermonde matroids",
+    "Lean 4"
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-12-16"
+}

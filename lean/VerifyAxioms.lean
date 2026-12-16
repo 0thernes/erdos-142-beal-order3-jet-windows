@@ -1,0 +1,42 @@
+module
+-- SPDX-License-Identifier: Apache-2.0
+-- Copyright (c) 2026 Alexander Stephen Donahue
+
+public import Solution
+public import PalomarSolution
+public import NonVacuity
+public import AdversarialTests
+
+#print axioms Solution.t1_log_circle_window
+#print axioms Solution.t2_order2_jet_and_witt_caps
+#print axioms Solution.t3_eisenstein_order3_classification
+#print axioms Solution.t4_uniform_matroid_duality
+#print axioms BealOrder3.Palomar.target_beal_fig1_1_log_circle_window
+#print axioms BealOrder3.Palomar.target_order2_jet_ring_and_witt_carry_caps
+#print axioms BealOrder3.Palomar.target_eisenstein_order3_prime_3ap_classification
+#print axioms BealOrder3.Palomar.target_uniform_vandermonde_matroid_duality
+#print axioms BealOrder3.LogCircleWindow.window_exact_scale_invariance
+#print axioms BealOrder3.LogCircleWindow.window_additivity_defect
+#print axioms BealOrder3.LogCircleWindow.beal_fig1_1_window_2_8_certified
+#print axioms BealOrder3.LogCircleWindow.multi_window_ladder_certified
+#print axioms BealOrder3.Order2JetWittCaps.Jet2.mul_comm
+#print axioms BealOrder3.Order2JetWittCaps.Jet2.mul_assoc
+#print axioms BealOrder3.Order2JetWittCaps.Jet2.order1_product_to_order2_gate
+#print axioms BealOrder3.Order2JetWittCaps.Jet2.order2_power_lift
+#print axioms BealOrder3.Order2JetWittCaps.beal_fig4_1_third_share_transfer
+#print axioms BealOrder3.Order2JetWittCaps.witt_w2_3ap_carry_law
+#print axioms BealOrder3.Order2JetWittCaps.witt_w2_exact_caps_and_supermultiplicativity
+#print axioms BealOrder3.EisensteinOrder3Primes.Eisenstein.norm_mul
+#print axioms BealOrder3.EisensteinOrder3Primes.Eisenstein.eisenstein_splitting_norm
+#print axioms BealOrder3.EisensteinOrder3Primes.order3_cauchy_schwarz_sos
+#print axioms BealOrder3.EisensteinOrder3Primes.universal_cubic_residue_3ap_positive_ge_20
+#print axioms BealOrder3.EisensteinOrder3Primes.order3_primes_and_extremal_H3_13_19_certified
+#print axioms BealOrder3.UniformMatroidCutRank.universal_mds_cut_rank_formula
+#print axioms BealOrder3.UniformMatroidCutRank.universal_matroid_cut_rank_duality
+#print axioms BealOrder3.UniformMatroidCutRank.universal_max_cut_rank
+#print axioms BealOrder3.UniformMatroidCutRank.vandermonde_diff_nonzero_mod_p
+#print axioms BealOrder3.UniformMatroidCutRank.concrete_vandermonde_mds_minors_certified
+#print axioms BealOrder3.NonVacuity.nonvac_window_scale_3
+#print axioms BealOrder3.NonVacuity.nonvac_eisenstein_p31
+#print axioms BealOrder3.AdversarialTests.refutes_over_tight_window_2_8
+#print axioms BealOrder3.AdversarialTests.refutes_sharpness_boundary_p19

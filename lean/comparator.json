@@ -1,0 +1,15 @@
+{
+  "challenge_module": "PalomarChallenge",
+  "solution_module": "PalomarSolution",
+  "theorem_names": [
+    "BealOrder3.Palomar.target_beal_fig1_1_log_circle_window",
+    "BealOrder3.Palomar.target_order2_jet_ring_and_witt_carry_caps",
+    "BealOrder3.Palomar.target_eisenstein_order3_prime_3ap_classification",
+    "BealOrder3.Palomar.target_uniform_vandermonde_matroid_duality"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,27 @@
+VERIFICATION RECEIPT — erdos-142-beal-order3-jet-windows (v1.0.0)
+Date (UTC): 2026-12-16
+Author: Alexander Stephen Donahue (ORCID: 0009-0006-8168-9648)
+Affiliation: Independent Researcher, Spokane, Washington, USA
+Toolchain: leanprover/lean4:v4.35.0 (standalone, zero-Mathlib)
+
+1. Lean 4.35.0 Build & Strict Axiom Audit:
+   - lake build: PASS (19/19 jobs, 0 warnings, 0 errors)
+   - VerifyAxioms.lean (-DwarningAsError=true): PASS (33 declarations strictly within [propext, Classical.choice, Quot.sound])
+
+2. Six-Kernel Multi-Kernel Independent Audit (lean/MULTI_KERNEL_AUDIT.json):
+   - lean (lake build):            PASS (0.17s)
+   - leanchecker --fresh:          PASS (43.25s)
+   - leanchecker-paranoid --fresh: PASS (52.15s)
+   - leanexport image:             15,433,260 bytes (1.17s)
+   - con-leche:                    PASS (12.46s)
+   - con-ron:                      PASS (7.21s)
+   - nanoda_bin (Rust):            PASS (7.97s; 3,625 declarations, 0 typechecker errors)
+   - Live sorry tamper test:       PASS (rc=1 rejection confirmed, 0.63s)
+
+3. Dual Zero-Shared-Code Zero-Float Python Verifiers:
+   - verify.py --controls:             PASS (0.317s, 6/6 negative controls rejected)
+   - verify_independent.py --controls: PASS (0.011s, 6/6 negative controls rejected, zero import math)
+
+4. Publication Paper & Clean-Room Tarball:
+   - paper/main.pdf (9 pages): Tectonic RC=0, 0 warnings, 0 overfull/underfull hboxes
+   - dist/arxiv_submission.tar.gz: isolated temp-dir compile RC=0

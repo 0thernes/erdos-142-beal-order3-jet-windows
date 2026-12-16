@@ -1,0 +1,33 @@
+schema_version: "0.4"
+id: "erdos-142-beal-order3-jet-windows"
+title: "Order-3 Prime Cubic-Residue Caps, Order-2 Witt Jet Supermultiplicativity, Logarithmic Circle Windows, and All-Degree Vandermonde Matroid Duality for Erdos Problem #142"
+problem_reference: "Erdos Problem #142 (https://www.erdosproblems.com/142) — structural bridges; open problem remains open"
+authors:
+  - name: "Alexander Stephen Donahue"
+    orcid: "0009-0006-8168-9648"
+    affiliation: "Independent Researcher, Spokane, Washington, USA"
+    email: "0_0@0thernes.art"
+license: "Apache-2.0"
+lean_toolchain: "leanprover/lean4:v4.35.0"
+mathlib_dependency: false
+challenge_file: "lean/PalomarChallenge.lean"
+solution_file: "lean/PalomarSolution.lean"
+axiom_audit_file: "lean/VerifyAxioms.lean"
+comparator_config: "lean/comparator.json"
+targets:
+  - name: "BealOrder3.Palomar.target_beal_fig1_1_log_circle_window"
+    status: "proved"
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+  - name: "BealOrder3.Palomar.target_order2_jet_ring_and_witt_carry_caps"
+    status: "proved"
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+  - name: "BealOrder3.Palomar.target_eisenstein_order3_prime_3ap_classification"
+    status: "proved"
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+  - name: "BealOrder3.Palomar.target_uniform_vandermonde_matroid_duality"
+    status: "proved"
+    axioms: ["propext", "Quot.sound"]
+multi_kernel_audit:
+  file: "lean/MULTI_KERNEL_AUDIT.json"
+  checkers_passed: ["lean", "leanchecker --fresh", "leanchecker-paranoid --fresh", "con-leche", "con-ron", "nanoda_bin"]
+  tamper_test_passed: true

@@ -3,7 +3,7 @@
 ## Prerequisites
 - Python 3.9+ (standard library only for `verify.py` and `verify_independent.py`)
 - Lean 4.35.0 via `elan` (zero Mathlib download required; builds in ~25 seconds)
-- Optional: Tectonic (`tectonic -X compile paper/main.tex`) to recompile the 9-page PDF
+- Optional: Tectonic (`tectonic -X compile paper/main.tex`) to recompile the 10-page PDF
 
 ## Step-by-Step Verification
 

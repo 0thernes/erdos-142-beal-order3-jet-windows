@@ -11,6 +11,7 @@
 \usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=teal!60!black,urlcolor=blue!70!black]{hyperref}
 
 \setlength{\emergencystretch}{2.2em}
+\raggedbottom
 
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
@@ -50,7 +51,7 @@ Inspired by two December~2026 preprints from OpenAI---on \emph{Arithmetic Tensor
 \section{Introduction and Scope}
 \label{sec:intro}
 
-Erd\H{o}s Problem~\#142~\cite{ErdosTuran1936,BloomErdos142} asks for an asymptotic formula for $r_k(N)$, the maximum cardinality of a subset $A \subseteq \{1,\dots,N\}$ containing no nontrivial $k$-term arithmetic progression ($k$-AP), and in particular whether $r_k(N) = o(N / \log N)$---a threshold whose resolution would settle the Erd\H{o}s--Tur\'an conjecture on arithmetic progressions. While Szemer\'edi's theorem~\cite{Szemeredi1975} gives $r_k(N) = o(N)$, Kelley--Meka~\cite{KelleyMeka2023} achieved $r_3(N) \le N \exp(-c(\log N)^{1/12})$, and Leng--Sah--Sawhney~\cite{LengSahSawhney2024} achieved $r_k(N) \le N \exp(-(\log\log N)^{c_k})$ for $k \ge 5$, the logarithmic barrier $o(N/\log N)$ remains wide open even for $k = 3$.
+Erd\H{o}s Problem~\#142~\cite{ErdosTuran1936,BloomErdos142} asks for an asymptotic formula for $r_k(N)$, the maximum cardinality of a subset $A \subseteq \{1,\dots,N\}$ containing no nontrivial $k$-term arithmetic progression ($k$-AP), a question closely tied to Erd\H{o}s's conjecture that sets with divergent reciprocal sum contain arbitrarily long arithmetic progressions, which would follow from bounds of the shape $r_k(N) = O(N/(\log N)^{1+\varepsilon})$. Szemer\'edi's theorem~\cite{Szemeredi1975} gives $r_k(N) = o(N)$. For $k = 3$ the logarithmic barrier was broken by Bloom--Sisask~\cite{BloomSisask2020} and then decisively by Kelley--Meka~\cite{KelleyMeka2023}, who proved $r_3(N) \le N \exp(-c(\log N)^{1/12})$; Leng--Sah--Sawhney~\cite{LengSahSawhney2024} proved $r_k(N) \le N \exp(-(\log\log N)^{c_k})$ for $k \ge 5$. For every $k \ge 4$ the bound $r_k(N) = o(N/\log N)$ remains open, and no asymptotic formula for $r_k(N)$ is known for any $k \ge 3$; the gap to Behrend-type lower bounds~\cite{Behrend1946} remains large.
 
 In December~2026, two preprints from OpenAI introduced striking algebraic-analytic machinery: \emph{Arithmetic Tensor Geometry}~\cite{OpenAI_ATG_2026} (henceforth \texttt{[AT]}), which relates indicator tensors of linear subspaces over $\F_p$ to rank matroids via cut-rank formulas (Theorem~A.1), and \emph{Beal's Conjecture and Primes of Order Three}~\cite{OpenAI_Beal_2026}, which introduces logarithmic circle frequency windows $W(\beta, R)$ (Fig.~1.1), order-$2$ jet transfers with $1/3$-share depth $T/3$ (Fig.~4.1), and Eisenstein splitting $4p = L^2 + 27M^2$ of order-$3$ primes $p \equiv 1 \pmod 3$.
 
@@ -64,9 +65,14 @@ This paper gives a completely rigorous, machine-checked answer structured into f
   \item \textbf{Pillar~4 (All-Degree Uniform Vandermonde Matroid Duality, Section~\ref{sec:matroid}):} Universal \texttt{[AT]} Theorem~A.1 cut-rank identity $\log_p r_{T_{C_{k,D}(\F_p)}}(S) = \min(|S|, k-|S|, D+1, k-D-1)$ for degree-$D$ polynomial progression codes over $\F_p$ ($p \ge k$), exact matroid duality $U_{D+1,k}^* = U_{k-D-1,k}$, symbolic Vandermonde non-vanishing for all $p \ge k$, and $9$ concrete MDS minor certifications ($1{,}024$ cuts).
 \end{enumerate}
 
+\begin{remark}[Relation to Classical and Companion Work]
+\label{rem:prior}
+Several ingredients are classical, and we formalize rather than discover them: Gauss's cubic cyclotomic numbers underlying~\eqref{eq:gauss_N3} (see~\cite{BerndtEvansWilliams1998}), and the fact that the dual of a Reed--Solomon (Vandermonde) code is again MDS, i.e.\ $U_{D+1,k}^* = U_{k-D-1,k}$~\cite{MacWilliamsSloane1977}. A concurrent same-day companion preprint by the author~\cite{DonahueVandermondeATG_2026} independently proves a Reed--Solomon duality $D \leftrightarrow k-2-D$ for Gaussian spectral widths of Rankin codes and a coarser $10^{-5}$ enclosure of $\ln 4 - 3/4$. The contributions specific to the present paper are the $10^{-8}$ certified window ladder with exact discrete harmonic comparison, the Witt $W_2(\F_p)$ carry law and carry-coupled cap computations, the cubic-residue $3$-AP classification, and the explicit cut-rank formula~\eqref{eq:mds_cut} with concrete minor certificates.
+\end{remark}
+
 \begin{remark}[Honest Verification Boundary \& AI Disclosure]
 \label{rem:honesty}
-\textbf{Erd\H{o}s Problem~\#142 remains open.} None of the four theorems proved herein proves $r_k(N) = o(N/\log N)$ or solves Beal's conjecture. This preprint is \emph{not peer reviewed}. Automated AI coding and proof-engineering assistants were used during exploration, Lean~4 tactic synthesis, Python verification scripting, and LaTeX preparation; all mathematical claims rest exclusively on the standalone machine-checked Lean~4.35.0 proofs (six independent kernels) and zero-float exact-rational verifiers documented in Section~\ref{sec:verification}.
+\textbf{Erd\H{o}s Problem~\#142 remains open.} None of the four theorems proved herein yields an asymptotic formula for $r_k(N)$, improves any known upper bound on $r_k(N)$, or bears on Beal's conjecture itself. This preprint is \emph{not peer reviewed}. Automated AI coding and proof-engineering assistants were used during exploration, Lean~4 tactic synthesis, Python verification scripting, and LaTeX preparation; all mathematical claims rest exclusively on the standalone machine-checked Lean~4.35.0 proofs (six independent kernels) and zero-float exact-rational verifiers documented in Section~\ref{sec:verification}.
 \end{remark}
 
 \section{Pillar 1: Logarithmic Circle Frequency Windows}
@@ -240,7 +246,7 @@ The following results are formally verified in the Lean module \texttt{BealOrder
   \[
     H_3(p) \text{ is } 3\text{-AP-free} \quad\Longleftrightarrow\quad p \in \{7, 13, 19\}.
   \]
-  Furthermore, $H_3(13) = \{1, 5, 8, 12\}$ and $H_3(19) = \{1, 7, 8, 11, 12, 18\}$ are the \textbf{only two extremal $3$-AP-free cubic subgroups in all of mathematics}, attaining $r_3(\Z/13\Z) = 4$ (exhaustively kernel-certified in Lean~4 via \texttt{noCapExceedingZeroFix 13 4}) and $r_3(\Z/19\Z) = 6$ (cap validity kernel-certified in Lean~4; exact upper bound $r_3(\Z/19\Z) = 6$ certified via exhaustive branch-and-bound in our independent Python verifiers), whereas $H_3(7) = \{1, 6\}$ has size $2 < 3 = r_3(\Z/7\Z)$.
+  Furthermore, $H_3(13) = \{1, 5, 8, 12\}$ and $H_3(19) = \{1, 7, 8, 11, 12, 18\}$ are the \textbf{only cubic residue subgroups that are both $3$-AP-free and extremal}. They attain $r_3(\Z/13\Z) = 4$, which is exhaustively kernel-certified in Lean~4 via \texttt{noCapExceedingZeroFix}, and $r_3(\Z/19\Z) = 6$, where cap validity is kernel-certified in Lean~4 and the matching upper bound is certified by exhaustive branch-and-bound in our independent Python verifiers. By contrast, $H_3(7) = \{1, 6\}$ has size $2 < 3 = r_3(\Z/7\Z)$.
 \end{enumerate}
 \end{theorem}
 
@@ -303,9 +309,9 @@ For every prime $p \ge k$ and every degree $0 \le D < k$, let $r := D + 1 = \dim
 \section{Why \texorpdfstring{Erd\H{o}s}{Erdos} Problem~\#142 Remains Open: Structural Obstructions}
 \label{sec:obstruction}
 
-Applying~\cite{OpenAI_ATG_2026,OpenAI_Beal_2026} rigorously exposes \emph{three precise mathematical barriers} explaining why none of these mechanisms settles $r_k(N) = o(N/\log N)$:
+Applying~\cite{OpenAI_ATG_2026,OpenAI_Beal_2026} rigorously exposes \emph{three precise mathematical barriers} explaining why none of these mechanisms yields new upper bounds on $r_k(N)$ (in particular $r_k(N) = o(N/\log N)$ for $k \ge 4$) or an asymptotic formula:
 \begin{enumerate}
-  \item \emph{Local-to-global scale invariance vs.\ logarithmic decay:} In Pillar~1, $W(c\beta, cR) = W(\beta, R)$ is scale-invariant, reflecting logarithmic Haar measure $dr/r$. While Beal's proof leverages rigidity of multiplicative prime powers across logarithmic windows, a generic dense subset $A \subseteq \{1,\dots,N\}$ lacks multiplicative structure, so logarithmic-window accounting alone cannot beat Behrend's $\exp(-c\sqrt{\log N})$ barrier~\cite{Behrend1946} without analytic Fourier/Gowers inverse input~\cite{KelleyMeka2023,LengSahSawhney2024}.
+  \item \emph{Local-to-global scale invariance vs.\ logarithmic decay:} In Pillar~1, $W(c\beta, cR) = W(\beta, R)$ is scale-invariant, reflecting logarithmic Haar measure $dr/r$. While Beal's proof leverages rigidity of multiplicative prime powers across logarithmic windows, a generic dense subset $A \subseteq \{1,\dots,N\}$ lacks multiplicative structure, so logarithmic-window accounting alone cannot produce density-increment upper bounds; those require analytic Fourier or Gowers-inverse input~\cite{KelleyMeka2023,LengSahSawhney2024}, and even then a large gap to Behrend-type constructions~\cite{Behrend1946} persists.
   \item \emph{Witt carry-coupling breaks polynomial-method decoupling:} In Pillar~2, the exact $+75\%$ supermultiplicativity jump $r_3(\Z/25\Z) = 7 > 4 = r_3(\F_5)^2$ proves that the nilpotent carry cocycle $c_p \in \{-1, 0, +1\}$ destroys the clean tensor-power multiplicativity behind the Ellenberg--Gijswijt slice-rank cap-set bound~\cite{EllenbergsGijswijt2017}. Extending slice-rank or \texttt{[AT]} matroid invariants from $\F_p^n$ to $\Z/N\Z$ must absorb non-abelian carry twists.
   \item \emph{Multiplicative pseudorandomness vs.\ additive avoidance:} In Pillar~3, $H_3(p)$ has density $1/3$, yet Gauss--Jacobi character-sum cancellation forces $N_3(p) \sim p/9$ for all $p \ge 31$, leaving only the three small primes $\{7, 13, 19\}$ $3$-AP-free. Similarly, in Pillar~4, the uniform matroid $U_{2,k}$ has cut rank at most $2$ across every bipartition regardless of $k$, showing that bipartition flattening ranks of the $k$-AP indicator tensor saturate at $p^2$ and do not capture the higher-order Gowers $U^{k-1}$ obstructions governing $r_k(N)$ for $k \ge 4$.
 \end{enumerate}

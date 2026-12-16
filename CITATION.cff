@@ -13,7 +13,7 @@ authors:
 repository-code: "https://github.com/0thernes/erdos-142-beal-order3-jet-windows"
 url: "https://0thernes.art"
 license: Apache-2.0
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-16"
 keywords:
   - "Erdos Problem 142"

@@ -1,4 +1,4 @@
-VERIFICATION RECEIPT — erdos-142-beal-order3-jet-windows (v1.0.0)
+VERIFICATION RECEIPT — erdos-142-beal-order3-jet-windows (v1.0.1)
 Date (UTC): 2026-12-16
 Author: Alexander Stephen Donahue (ORCID: 0009-0006-8168-9648)
 Affiliation: Independent Researcher, Spokane, Washington, USA
@@ -23,5 +23,5 @@ Toolchain: leanprover/lean4:v4.35.0 (standalone, zero-Mathlib)
    - verify_independent.py --controls: PASS (0.011s, 6/6 negative controls rejected, zero import math)
 
 4. Publication Paper & Clean-Room Tarball:
-   - paper/main.pdf (9 pages): Tectonic RC=0, 0 warnings, 0 overfull/underfull hboxes
+   - paper/main.pdf (10 pages): Tectonic RC=0, 0 warnings, 0 overfull/underfull hboxes
    - dist/arxiv_submission.tar.gz: isolated temp-dir compile RC=0

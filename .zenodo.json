@@ -1,8 +1,8 @@
 {
-  "title": "Order-3 Prime Cubic-Residue Caps, Order-2 Witt Jet Supermultiplicativity, Logarithmic Circle Windows, and All-Degree Vandermonde Matroid Duality for Erdos Problem #142",
+  "title": "Order-3 Prime Cubic-Residue Caps, Order-2 Witt Jet Supermultiplicativity, Logarithmic Circle Windows, and All-Degree Vandermonde Matroid Duality for Erdős Problem #142",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "Standalone zero-Mathlib Lean 4.35.0 formalization (six-kernel audited), dual zero-float exact-rational Python verifiers, and 10-page AMS-LaTeX preprint isolating four certified algebraic-combinatorial bridges from OpenAI's December 2026 Arithmetic Tensor Geometry and Beal Order-3 Prime preprints to Erdos Problem #142. Not peer reviewed; Erdos Problem #142 remains open.",
+  "description": "An unrefereed preprint on cubic residues, Witt jets, circle windows and Vandermonde matroids. Across nine Vandermonde regimes the count is 252 maximal minors and 1,024 cuts. These totals count different objects. See the source revision for the scope of the formal statements. The paper and software have separate licenses.",
   "creators": [
     {
       "name": "Donahue, Alexander Stephen",
@@ -19,6 +19,7 @@
     "Vandermonde matroids",
     "Lean 4"
   ],
-  "version": "1.0.1",
-  "publication_date": "2026-12-16"
+  "version": "1.0.2",
+  "publication_date": "2026-12-16",
+  "notes": "This metadata identifies the cited release at https://github.com/0thernes/erdos-142-beal-order3-jet-windows/tree/9da0e5062b89d5c33b458b3ad73bc5e037799666. Cite the exact checkout for any later corrections. A change to this template leaves previously archived deposits unchanged."
 }

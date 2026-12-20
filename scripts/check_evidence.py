@@ -1,5 +1,6 @@
 """Verify distributed file bytes and the named Lean dependency reports."""
 import argparse
+import json
 import hashlib
 from pathlib import Path
 import re
@@ -12,6 +13,27 @@ REPORT_COUNT = 33
 def require(ok, message):
     if not ok:
         raise ValueError(message)
+
+
+def check_template(citation, template):
+    """Require the deposit label to identify the same source edition as CFF."""
+    for key, field in (("version", "version"), ("date-released", "publication_date"),
+                       ("title", "title")):
+        lines = re.findall(r'^' + re.escape(key) + r': "([^"\n]+)"[ \t]*$', citation, re.M)
+        require(len(lines) == 1 and lines[0] == template.get(field), f"Metadata drift in {key}")
+
+
+def check_metadata():
+    citation = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+    template = json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))
+    check_template(citation, template)
+    for key in ("title", "version", "publication_date"):
+        try:
+            check_template(citation, {**template, key: None})
+        except ValueError:
+            continue
+        raise RuntimeError(f"Accepted missing metadata for {key}")
+    print("Verified title, edition and issue date with three negative controls.")
 
 
 def inventory(tracked):
@@ -90,6 +112,7 @@ if __name__ == "__main__":
     parser.add_argument("--tracked", type=Path, help="Output of git ls-files -z")
     parser.add_argument("--axioms", type=Path, help="Fresh Lean output for VerifyAxioms.lean")
     args = parser.parse_args()
+    check_metadata()
     inventory(args.tracked)
     check_regimes()
     if args.axioms is not None:

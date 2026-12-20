@@ -2,6 +2,8 @@
 
 **[Research release v1.0.2](https://github.com/0thernes/erdos-142-beal-order3-jet-windows/releases/tag/v1.0.2)** · [Reproduce the checks](REPLICATION.md) · [Dependencies of 33 named declarations](lean/ExpectedAxioms.txt)
 
+The [Zenodo template](.zenodo.json) follows the [cited source edition](https://github.com/0thernes/erdos-142-beal-order3-jet-windows/tree/9da0e5062b89d5c33b458b3ad73bc5e037799666). The [metadata precedence rule](https://help.zenodo.org/docs/vcs/describe-software/zenodo-json/) makes this file decisive for automated deposits. Before another release, check the title, version and date together. Existing deposits retain their own labels.
+
 The corrected total is **252 maximal minors** across nine Vandermonde regimes. The same regimes have **1,024 cuts**. The first count sums binomial coefficients and the second sums powers of two. The [release correction](https://github.com/0thernes/erdos-142-beal-order3-jet-windows/releases/tag/v1.0.2) supersedes the earlier prose count. The dated verification receipt records the earlier run. The comparison task in `lean/PalomarChallenge.lean` contains four placeholders. The proofs are in [PalomarSolution.lean](lean/PalomarSolution.lean).
 
 [![License: Apache-2.0](https://img.shields.io/badge/Code-Apache--2.0-blue.svg)](LICENSE)

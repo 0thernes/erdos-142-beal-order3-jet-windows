@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: "Order-3 Prime Cubic-Residue Caps, Order-2 Witt Jet Supermultiplicativity, Logarithmic Circle Windows, and All-Degree Vandermonde Matroid Duality for Erdős Problem #142"
-message: "If you use this formalization, witness data, or preprint, please cite it as below."
+message: "Cite release v1.0.2 for the paper and formalization. For later verification changes, also record the Git commit."
 type: software
 authors:
   - family-names: Donahue
@@ -13,7 +13,7 @@ authors:
 repository-code: "https://github.com/0thernes/erdos-142-beal-order3-jet-windows"
 url: "https://0thernes.art"
 license: Apache-2.0
-version: "1.0.1"
+version: "1.0.2"
 date-released: "2026-12-16"
 keywords:
   - "Erdos Problem 142"

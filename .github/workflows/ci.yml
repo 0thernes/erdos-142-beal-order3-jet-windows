@@ -49,7 +49,12 @@ jobs:
 
       - name: Run strict axiom audit (-DwarningAsError=true)
         working-directory: lean
-        run: lake env lean -DwarningAsError=true VerifyAxioms.lean
+        run: lake env lean -DwarningAsError=true VerifyAxioms.lean > "$RUNNER_TEMP/axioms.txt"
+
+      - name: Compare the inventory and named Lean dependencies
+        run: |
+          git ls-files -z > "$RUNNER_TEMP/paths"
+          python3 -B scripts/check_evidence.py --tracked "$RUNNER_TEMP/paths" --axioms "$RUNNER_TEMP/axioms.txt"
 
       - name: Enforce zero forbidden tokens in Lean proofs (excluding PalomarChallenge)
         run: |

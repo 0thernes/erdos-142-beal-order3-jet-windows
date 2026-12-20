@@ -1,5 +1,9 @@
 # Order-3 Prime Cubic-Residue Caps, Order-2 Witt Jet Supermultiplicativity, Logarithmic Circle Windows, and All-Degree Vandermonde Matroid Duality for Erdős Problem #142
 
+**[Research release v1.0.2](https://github.com/0thernes/erdos-142-beal-order3-jet-windows/releases/tag/v1.0.2)** · [Reproduce the checks](REPLICATION.md) · [Dependencies of 33 named declarations](lean/ExpectedAxioms.txt)
+
+The corrected total is **252 maximal minors** across nine Vandermonde regimes. The same regimes have **1,024 cuts**. The first count sums binomial coefficients and the second sums powers of two. The [release correction](https://github.com/0thernes/erdos-142-beal-order3-jet-windows/releases/tag/v1.0.2) supersedes the earlier prose count. The dated verification receipt records the earlier run. The comparison task in `lean/PalomarChallenge.lean` contains four placeholders. The proofs are in [PalomarSolution.lean](lean/PalomarSolution.lean).
+
 [![License: Apache-2.0](https://img.shields.io/badge/Code-Apache--2.0-blue.svg)](LICENSE)
 [![Docs: CC-BY-4.0](https://img.shields.io/badge/Paper%20%26%20Docs-CC--BY--4.0-lightgrey.svg)](LICENSE-DOCS)
 [![Lean 4.35.0](https://img.shields.io/badge/Lean-4.35.0%20(zero--Mathlib)-purple.svg)](lean/lean-toolchain)
